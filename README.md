@@ -1,4 +1,4 @@
-# NxtQube — Tenant Management App
+# Tenant Management App
 
 A mobile-first web app for managing rental units, built with **React + Vite** (frontend) and **Express.js** (backend). All data is stored in **Google Sheets** and supporting documents are kept in **Google Drive**.
 
